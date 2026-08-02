@@ -60,14 +60,19 @@ This project demonstrates fundamental data mining concepts, including:
 * Market Basket Analysis with association rules
 * Building an interactive analytics application
  
-## images 
+---
 
-<img src="./images/img1.png"/>
-<br>
-<img src="./images/img2.png"/>
-<br>
-<img src="./images/img3.png"/>
-<br>
-<img src="./images/img4.png"/>
-<br>
-<img src="./images/img5.png"/>
+## 🖼️ Preview & Screenshots
+
+Below are screenshots demonstrating the system in action:
+
+| Screen 1 | Screen 2 |
+|---|---|
+| ![Menu Options 1](images/img1.png) | ![Menu Options 2](images/img2.png) |
+
+| Screen 3 | Screen 4 |
+|---|---|
+| ![Execution Flow 1](images/img3.png) | ![Execution Flow 2](images/img4.png) |
+| ![Execution Flow 1](images/img5.png) ||
+
+---
